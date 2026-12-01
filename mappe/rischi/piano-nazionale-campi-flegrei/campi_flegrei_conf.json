@@ -65,7 +65,7 @@
       },
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano%20Nazionale%20Campi%20Flegrei/campi_flegrei_features.json",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/piano-nazionale-campi-flegrei/campi_flegrei_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/piano-nazionale-campi-flegrei/campi_flegrei_style.json"
     }
   ]
 }

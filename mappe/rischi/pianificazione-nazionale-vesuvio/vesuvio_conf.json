@@ -15,7 +15,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano_Nazionale_Vesuvio/piano_naz_ves_dati_z_rossa.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/pianificazione-nazionale-vesuvio/vesuvio_zona_rossa_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/pianificazione-nazionale-vesuvio/vesuvio_zona_rossa_style.json"
     },
     {
       "key": "a6bd5fd4-38ff-4be3-9389-c952eb174fcb",
@@ -23,7 +23,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano_Nazionale_Vesuvio/piano_naz_ves_dati_z_gialla.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/pianificazione-nazionale-vesuvio/vesuvio_zona_gialla_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/pianificazione-nazionale-vesuvio/vesuvio_zona_gialla_style.json"
     },
     {
       "key": "82ee3b1f-0e6a-4b82-8938-1361c9800821",
@@ -31,7 +31,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano_Nazionale_Vesuvio/piano_naz_ves_dati_aree_incontro.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/pianificazione-nazionale-vesuvio/vesuvio_aree_incontro_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/pianificazione-nazionale-vesuvio/vesuvio_aree_incontro_style.json"
     },
     {
       "key": "fe70e23e-8b21-4b37-a897-430ed5c04bc7",
@@ -39,7 +39,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano_Nazionale_Vesuvio/piano_naz_ves_dati_aree_attesa.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/pianificazione-nazionale-vesuvio/vesuvio_aree_attesa_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/pianificazione-nazionale-vesuvio/vesuvio_aree_attesa_style.json"
     }
   ]
 }

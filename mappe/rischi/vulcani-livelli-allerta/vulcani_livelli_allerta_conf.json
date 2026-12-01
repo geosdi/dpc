@@ -19,7 +19,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/refs/heads/master/rischi/vulcani-livelli-allerte/vulcani_liv_allerta_maplite.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/vulcani-livelli-allerta/vulcani_emersi_style.json",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/vulcani-livelli-allerta/vulcani_emersi_style.json",
       "tooltip": {
         "properties": [
           {
@@ -54,7 +54,7 @@
       "visible": false,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/refs/heads/master/rischi/vulcani-livelli-allerte/vulcani_sottomarini_maplite.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/vulcani-livelli-allerta/vulcani_sottomarini_style.json",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/vulcani-livelli-allerta/vulcani_sottomarini_style.json",
       "tooltip": {
         "properties": [
           {
