@@ -1,0 +1,10 @@
+{
+  "rules": [],
+  "default": {
+    "fillColor": "#e3ec6d",
+    "weight": 2.3,
+    "opacity": 1,
+    "fillOpacity": 0,
+    "color": "red"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "rules": [
+    {
+      "when": {
+        "tipo": "MAXISCHERMO"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/screen.png",
+          "size": [20, 20]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "AMBULANZA"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/ambulanza.png",
+          "size": [20, 20]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "ASSISTENZA"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/assistenza.png",
+          "size": [20, 20]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "BAGNI"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/restroom.png",
+          "size": [20, 20]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "PMA"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/pma.png",
+          "size": [20, 20]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "H2O"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/geosdi/funerali-papa-francesco/refs/heads/main/icona_H2O.png",
+          "size": [30, 30]
+        }
+      }
+    },
+    {
+      "when": {
+        "tipo": "ACCESSO"
+      },
+      "style": {
+        "fillColor": "#ff8c00",
+        "radius": 6,
+        "weight": 0.5,
+        "opacity": 1,
+        "fillOpacity": 0.7,
+        "color": "black"
+      }
+    }
+  ]
+}
