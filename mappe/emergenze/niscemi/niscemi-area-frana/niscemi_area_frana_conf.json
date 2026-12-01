@@ -9,7 +9,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/refs/heads/master/emergenze/frana_niscemi_2026/edificato_aree_iterdette.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/niscemi-area-frana/niscemi_edificato_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/niscemi/niscemi-area-frana/niscemi_edificato_style.json"
     },
     {
       "key": "e0d14c99-3afc-40d6-ab61-e1b2854b798f",
@@ -17,7 +17,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/refs/heads/master/emergenze/frana_niscemi_2026/fascia_sicurezza_OS19_28_02_2026.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/niscemi-area-frana/niscemi_fascia_sicurezza_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/niscemi/niscemi-area-frana/niscemi_fascia_sicurezza_style.json"
     },
     {
       "key": "d18dc1bd-250b-4feb-8be1-b4efda123135",
@@ -25,7 +25,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/refs/heads/master/emergenze/frana_niscemi_2026/area_interdetta_OS14_01_02_2026.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/niscemi-area-frana/niscemi_area_interdetta_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/niscemi/niscemi-area-frana/niscemi_area_interdetta_style.json"
     }
   ]
 }
