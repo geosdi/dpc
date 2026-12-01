@@ -1,0 +1,19 @@
+{
+  "default": {
+    "color": "#d19853",
+    "weight": 2,
+    "opacity": 0.8,
+    "fillOpacity": 0.8
+  },
+  "rules": [
+    {
+      "when": {
+        "Zona": "GIALLA"
+      },
+      "style": {
+        "fillColor": "#FFFF00"
+      },
+      "legend": "Zona gialla"
+    }
+  ]
+}
