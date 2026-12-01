@@ -1,17 +1,77 @@
 {
   "formatVersion": 2,
-  "name": "Piano Nazionale Campi Flegrei",
-  "description": "Piano Nazionale Campi Flegrei",
+  "name": "Percorsi delle navette - Campi Flegrei",
+  "description": "Percorsi delle navette del piano di allontanamento dei Campi Flegrei (esercitazione 2019)",
   "logo": {
     "secondary": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano%20Nazionale%20Campi%20Flegrei/logo_regione_campania.png"
   },
   "layers": [
     {
       "key": "647733a5-bbef-40fe-bc03-f73213beb246",
-      "label": "Servizi",
+      "label": "Percorsi navetta",
       "visible": true,
-      "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi.json",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi_style2.json"
+      "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi.geojson",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi_style.json",
+      "tooltip": {
+        "properties": [
+          {
+            "key": "n_tip_stra"
+          }
+        ]
+      },
+      "featureProperties": {
+        "fields": [
+          {
+            "key": "da_a_att",
+            "label": "Partenza",
+            "type": "string"
+          },
+          {
+            "key": "a_a_inc",
+            "label": "Arrivo",
+            "type": "string"
+          },
+          {
+            "key": "percorrenz",
+            "label": "Percorrenza",
+            "type": "string"
+          },
+          {
+            "key": "n_tip_stra",
+            "label": "Strade",
+            "type": "string"
+          },
+          {
+            "key": "lungh_a",
+            "label": "Lunghezza andata",
+            "type": "number",
+            "suffix": "m"
+          },
+          {
+            "key": "lungh_r",
+            "label": "Lunghezza ritorno",
+            "type": "number",
+            "suffix": "m"
+          },
+          {
+            "key": "tempo_a",
+            "label": "Tempo andata",
+            "type": "number",
+            "suffix": "min"
+          },
+          {
+            "key": "tempo_r",
+            "label": "Tempo ritorno",
+            "type": "number",
+            "suffix": "min"
+          },
+          {
+            "key": "bus_necess",
+            "label": "Bus necessari",
+            "type": "number"
+          }
+        ]
+      }
     }
   ]
 }
