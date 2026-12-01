@@ -1,0 +1,38 @@
+{
+  "formatVersion" : 2,
+  "name" : "Campi scuola 2025 – Anch'io sono la protezione civile",
+  "description" : "Campi scuola-Edizione 2025",
+  "featureInfo" : {
+    "view" : "sidebar",
+    "header" : {
+      "properties" : [ {
+        "label" : "Campi scuola"
+      } ]
+    }
+  },
+  "filters" : {
+    "fields" : [ {
+      "key" : "regione",
+      "label" : "Regione",
+      "on" : [ "Regione" ]
+    }, {
+      "key" : "provincia",
+      "label" : "Provincia",
+      "on" : [ "Provincia" ],
+      "match" : "eq"
+    }, {
+      "key" : "comune",
+      "label" : "Comune",
+      "on" : [ "Comune" ]
+    } ],
+    "totalLabel" : "Totale",
+    "excludeLayers" : [ 1 ]
+  },
+  "layers" : [ {
+    "key" : "8b8d27e9-8b0c-4165-8be8-ab15906b5142",
+    "label" : "Campi scuola",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/campi_scuola/2025/campi-scuola-2025-1-campi_scuola_2025.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/campi_scuola/2025/campi-scuola-2025-1-style.json"
+  } ]
+}
