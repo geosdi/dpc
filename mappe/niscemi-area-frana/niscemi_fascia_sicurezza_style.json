@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "when": {
+        "nome": {
+          "exists": true
+        }
+      },
+      "style": {
+        "fillColor": "#F58E27",
+        "color": "black",
+        "weight": 0.5,
+        "opacity": 0.5,
+        "fillOpacity": 0.5
+      },
+      "legend": "Fascia di sicurezza"
+    }
+  ]
+}
