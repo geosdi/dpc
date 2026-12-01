@@ -1,0 +1,17 @@
+{
+  "formatVersion": 2,
+  "name": "Piano Nazionale Campi Flegrei",
+  "description": "Piano Nazionale Campi Flegrei",
+  "logo": {
+    "secondary": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano%20Nazionale%20Campi%20Flegrei/logo_regione_campania.png"
+  },
+  "layers": [
+    {
+      "key": "647733a5-bbef-40fe-bc03-f73213beb246",
+      "label": "Servizi",
+      "visible": true,
+      "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi.json",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/percorsi/percorsi_style2.json"
+    }
+  ]
+}
