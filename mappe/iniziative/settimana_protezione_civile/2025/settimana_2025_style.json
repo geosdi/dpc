@@ -1,0 +1,9 @@
+{
+  "rules": [],
+  "default": {
+    "icon": {
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/iniziative/settimana-della-protezione-civile/settimana-protezione-civile-marker.png",
+      "size": [32, 41]
+    }
+  }
+}
