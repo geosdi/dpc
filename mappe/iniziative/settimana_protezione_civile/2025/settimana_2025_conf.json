@@ -17,7 +17,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/iniziative/settimana-della-protezione-civile/2025/settimana-protezione-civile-data.json",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/settimana_protezione_civile/2025/settimana_2025_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/settimana_protezione_civile/settimana_style.json"
     }
   ],
   "filters": {
