@@ -32,6 +32,6 @@
     "label" : "Campi scuola",
     "visible" : true,
     "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/campi_scuola/2024/campi-scuola-2024-1-campi_scuola_2024.geojson",
-    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/campi_scuola/2024/campi-scuola-2024-1-style.json"
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/campi_scuola/campi_scuola_style.json"
   } ]
 }
