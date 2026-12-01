@@ -1,0 +1,74 @@
+{
+  "rules": [
+    {
+      "when": {
+        "livello_allerta": "rosso"
+      },
+      "style": {
+        "shape": "triangle",
+        "fillColor": "#ff0000",
+        "color": "#000000",
+        "weight": 1,
+        "fillOpacity": 0.8,
+        "radius": 9
+      },
+      "legend": "Livello di allerta rosso"
+    },
+    {
+      "when": {
+        "livello_allerta": "arancione"
+      },
+      "style": {
+        "shape": "triangle",
+        "fillColor": "#ffa500",
+        "color": "#000000",
+        "weight": 1,
+        "fillOpacity": 0.8,
+        "radius": 9
+      },
+      "legend": "Livello di allerta arancione"
+    },
+    {
+      "when": {
+        "livello_allerta": "giallo"
+      },
+      "style": {
+        "shape": "triangle",
+        "fillColor": "#ffff00",
+        "color": "#000000",
+        "weight": 1,
+        "fillOpacity": 0.8,
+        "radius": 9
+      },
+      "legend": "Livello di allerta giallo"
+    },
+    {
+      "when": {
+        "livello_allerta": "verde"
+      },
+      "style": {
+        "shape": "triangle",
+        "fillColor": "#00ff00",
+        "color": "#000000",
+        "weight": 1,
+        "fillOpacity": 0.8,
+        "radius": 9
+      },
+      "legend": "Livello di allerta verde"
+    },
+    {
+      "when": {
+        "livello_allerta": "non definito"
+      },
+      "style": {
+        "shape": "triangle",
+        "fillColor": "#e2e7e9",
+        "color": "#000000",
+        "weight": 1,
+        "fillOpacity": 0.8,
+        "radius": 9
+      },
+      "legend": "Livello di allerta attualmente non definito"
+    }
+  ]
+}
