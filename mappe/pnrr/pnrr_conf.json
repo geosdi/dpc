@@ -1,0 +1,147 @@
+{
+  "formatVersion": 2,
+  "name": "Attuazione misure PNRR",
+  "description": "Dati aggiornati al 31 ottobre 2026",
+  "logo": {
+    "dpc": false,
+    "secondary": "./assets/images/logo/pnnr/pnnr_logo_white.svg"
+  },
+  "layers": [
+    {
+      "key": "2699b59e-751a-44ee-abda-4d0d4b7eabc8",
+      "label": "Comuni",
+      "visible": true,
+      "url": "https://raw.githubusercontent.com/geosdi/geosdi-data/refs/heads/main/limits_IT_municipalities.topo.json",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/pnrr/pnrr_style.json",
+      "tooltip": {
+        "properties": [
+          {
+            "key": "name"
+          },
+          {
+            "key": "progetti",
+            "label": "Tot. Progetti"
+          }
+        ]
+      },
+      "join": [
+        {
+          "title": "Totale Progetti",
+          "url": "https://raw.githubusercontent.com/geosdi/pnrr/refs/heads/main/dati_PNRR_TabellaBase.json",
+          "dataKey": "PROCOM ISTAT_numero",
+          "layerKey": "com_istat_code_2024_num",
+          "labelKey": "TITOLO INTERVENTO",
+          "highlightBy": ["CUP"],
+          "aggregates": {
+            "progetti": {
+              "count": true
+            },
+            "finanziamento": {
+              "sum": "Valore_Progetto"
+            }
+          },
+          "featureProperties": {
+            "fields": [
+              {
+                "key": "CUP",
+                "fixed": true
+              },
+              {
+                "key": "SOGGETTO ATTUATORE",
+                "label": "Soggetto Attuatore",
+                "fixed": true
+              },
+              {
+                "key": "Altri comuni interessati",
+                "fixed": true,
+                "related": {
+                  "by": "CUP",
+                  "show": "Comune_Istat"
+                }
+              },
+              {
+                "key": "PROGETTO IN ESSERE/NUOVO",
+                "label": "Progetto In Essere/Nuovo",
+                "values": {
+                  "N": "Nuovo",
+                  "E": "In Essere"
+                }
+              },
+              {
+                "key": "Finanziamento_PNRR",
+                "label": "Finanziamento PNRR",
+                "suffix": "€"
+              },
+              {
+                "key": "Valore_Progetto",
+                "label": "Finanziamento Totale",
+                "suffix": "€"
+              },
+              {
+                "key": "CATEGORIA INTERVENTO",
+                "label": "Categoria Intervento"
+              },
+              {
+                "key": "TIPOLOGIA INTERVENTO",
+                "label": "Tipologia Intervento",
+                "values": {
+                  "D": "art. 25, comma 2, lett. D del d.lgs. n. 1/2018",
+                  "E": "art. 25, comma 2, lett. E del d.lgs. n. 1/2018"
+                }
+              },
+              {
+                "key": "StatoLavori",
+                "label": "Stato Lavori"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "featureInfo": {
+    "view": "sidebar",
+    "header": {
+      "properties": [
+        {
+          "key": "name",
+          "label": "Comune"
+        },
+        {
+          "key": "prov_name",
+          "label": "Provincia",
+          "htmlTag": "h3"
+        },
+        {
+          "key": "reg_name",
+          "label": "Regione",
+          "htmlTag": "h3"
+        },
+        {
+          "key": "progetti",
+          "label": "Progetti",
+          "htmlTag": "h3"
+        }
+      ]
+    }
+  },
+  "filters": {
+    "fields": [
+      {
+        "key": "PROGETTO IN ESSERE/NUOVO",
+        "input": "dropdown",
+        "options": [
+          {
+            "label": "In Essere",
+            "value": "E"
+          },
+          {
+            "label": "Nuovo",
+            "value": "N"
+          }
+        ]
+      },
+      "Regione"
+    ]
+  }
+}
