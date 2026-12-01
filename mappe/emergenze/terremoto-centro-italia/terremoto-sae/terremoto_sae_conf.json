@@ -21,7 +21,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/Comuni_terremoto.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-sae/sae_comuni_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-sae/sae_comuni_style.json"
     },
     {
       "key": "a8fba4ec-b487-4cc4-a345-b278f0299201",
@@ -29,7 +29,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/SAE_Comunicazione_1.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-sae/sae_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-sae/sae_style.json"
     }
   ]
 }

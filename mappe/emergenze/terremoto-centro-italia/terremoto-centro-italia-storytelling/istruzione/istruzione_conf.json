@@ -21,7 +21,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_istruzione/dati/Comuni_terremoto.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/istruzione/comuni_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/istruzione/comuni_style.json"
     },
     {
       "key": "1aeed79f-de71-4e52-bf8e-923044597d95",
@@ -29,7 +29,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_istruzione/dati/ComuniIstruzione.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/istruzione/istruzione_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/istruzione/istruzione_style.json"
     }
   ]
 }

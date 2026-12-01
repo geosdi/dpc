@@ -13,7 +13,7 @@
   "pages": [
     {
       "title": "Demografia",
-      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/demografia/demografia_conf.json",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/demografia/demografia_conf.json",
       "view": {
         "x": 13.5225,
         "y": 42.9242,
@@ -41,7 +41,7 @@
     },
     {
       "title": "Attività Produttive",
-      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/attivita_produttive/attivita_produttive_conf.json",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/attivita_produttive/attivita_produttive_conf.json",
       "view": {
         "x": 13.5225,
         "y": 42.9242,
@@ -69,7 +69,7 @@
     },
     {
       "title": "Istruzione",
-      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/istruzione/istruzione_conf.json",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/istruzione/istruzione_conf.json",
       "view": {
         "x": 13.5225,
         "y": 42.9242,
@@ -97,7 +97,7 @@
     },
     {
       "title": "Turismo",
-      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/turismo/turismo_conf.json",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/turismo/turismo_conf.json",
       "view": {
         "x": 13.5225,
         "y": 42.9242,
@@ -125,7 +125,7 @@
     },
     {
       "title": "Cultura",
-      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/cultura/cultura_conf.json",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/cultura/cultura_conf.json",
       "view": {
         "x": 13.5225,
         "y": 42.9242,

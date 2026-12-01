@@ -82,7 +82,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/ripristino_via/dati/Comuni_terremoto.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-viabilita/viabilita_comuni_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-viabilita/viabilita_comuni_style.json"
     },
     {
       "key": "b7f9e8a0-c574-4541-961d-61782879e0c3",
@@ -90,7 +90,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/ripristino_via/dati/Progetti_Riepilogo.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-viabilita/viabilita_progetti_riepilogo_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-viabilita/viabilita_progetti_riepilogo_style.json"
     },
     {
       "key": "8b6fdd68-f076-4135-86c7-0acdcd3e86d1",
@@ -98,7 +98,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/ripristino_via/dati/Progetti_L_B200.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-viabilita/viabilita_progetti_lineari_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-viabilita/viabilita_progetti_lineari_style.json"
     },
     {
       "key": "faabd5c3-a02b-4fe3-ac14-d3ed5f4e1ee1",
@@ -106,7 +106,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/ripristino_via/dati/Progetti_P_B200.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-viabilita/viabilita_progetti_puntuali_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-viabilita/viabilita_progetti_puntuali_style.json"
     },
     {
       "key": "c88abcfa-a8b6-4c59-9e65-6620659db90f",
@@ -114,7 +114,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/ripristino_via/dati/Interventi_Strade.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-viabilita/viabilita_interventi_strade_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-viabilita/viabilita_interventi_strade_style.json"
     }
   ]
 }

@@ -21,7 +21,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa%20demografia/dati/Comuni_terremoto.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/demografia/comuni_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/demografia/comuni_style.json"
     },
     {
       "key": "ce5b8e8e-77d8-45fe-90bd-4c4b3fb0f0ab",
@@ -29,7 +29,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa%20demografia/dati/ComuniDemografia.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/demografia/demografia_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/demografia/demografia_style.json"
     }
   ]
 }

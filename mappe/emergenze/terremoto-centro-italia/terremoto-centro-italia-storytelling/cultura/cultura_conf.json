@@ -21,7 +21,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_cultura/dati/Comuni_terremoto.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/cultura/comuni_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/cultura/comuni_style.json"
     },
     {
       "key": "9d033944-f0bf-4ce8-8af4-338fb2bb5ce2",
@@ -29,7 +29,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_cultura/dati/MiBACT_LuoghiCultura.geojson",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/cultura/cultura_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/terremoto-centro-italia/terremoto-centro-italia-storytelling/cultura/cultura_style.json"
     }
   ]
 }
