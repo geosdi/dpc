@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "aree_incontro_cf",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "3fad5493-17b3-4327-810c-067fbad421c2", "Area_di_incontro": "Villa Literno, Stazione ferroviaria, Piazza de Gasperi", "Località": "Napoli - Chiaiano, Napoli - Arenella, Giugliano in Campania", "Mezzo_di_trasporto": "Treno" }, "geometry": { "type": "Point", "coordinates": [ 14.067446999999834, 41.005580000003633 ] } },
+{ "type": "Feature", "properties": { "id": "ac6839bf-7350-430c-9021-e435fdfb3197", "Area_di_incontro": "Aversa, Stazione ferroviaria, Piazza Mazzini", "Località": "Quarto", "Mezzo_di_trasporto": "Treno" }, "geometry": { "type": "Point", "coordinates": [ 14.217972379999905, 40.973203410003606 ] } },
+{ "type": "Feature", "properties": { "id": "5dadb15d-ec54-4d1b-b1df-7d35efd742ac", "Area_di_incontro": "Napoli Porto, Stazione marittima", "Località": "Napoli - S. Ferdinando, Napoli - Montecalvario, Napoli - Chiaia, Napoli - Posillipo", "Mezzo_di_trasporto": "Nave" }, "geometry": { "type": "Point", "coordinates": [ 14.257745, 40.838354000003527 ] } },
+{ "type": "Feature", "properties": { "id": "8841a059-2c12-493d-95aa-c672f44754db", "Area_di_incontro": "Napoli, Stazione ferroviaria Centrale, Piazza Garibaldi", "Località": "Napoli - Bagnoli, Pozzuoli, Napoli - Soccavo, Napoli - Pianura,", "Mezzo_di_trasporto": "Treno, Pullman" }, "geometry": { "type": "Point", "coordinates": [ 14.272524, 40.852882000003532 ] } },
+{ "type": "Feature", "properties": { "id": "d7a1cfb1-3e99-4ba8-a5f8-53fcf690d43c", "Area_di_incontro": "Giugliano in Campania, Istituto 'Don Diana, Via Ripuaria", "Località": "Bacoli, Monte di Procida", "Mezzo_di_trasporto": "Pullman" }, "geometry": { "type": "Point", "coordinates": [ 14.078547109999846, 40.909528120003564 ] } },
+{ "type": "Feature", "properties": { "id": "0061d76b-fb82-4a65-929f-af86e382a6d0", "Area_di_incontro": "Afragola, Stazione ferroviaria di Napoli Afragola, Via Arena", "Località": "Napoli - Vomero, Marano di Napoli, Napoli - Fuorigrotta", "Mezzo_di_trasporto": "Treno, Pullman" }, "geometry": { "type": "Point", "coordinates": [ 14.331855, 40.928618000003581 ] } }
+]
+}

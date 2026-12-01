@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "gate_I_livello_cf",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "ID": 4, "COM_SERV": "Pozzuoli A", "GATE": "G05N", "REGIONE": "Lombardia", "NOME": "Svincolo \"Cuma/Arco Felice\"", "STRADA": "SS7quater", "DUREZIONE": "Nord" }, "geometry": { "type": "Point", "coordinates": [ 14.083712, 40.84354 ] } },
+{ "type": "Feature", "properties": { "ID": 3, "COM_SERV": "Pozzuoli B", "GATE": "G04N", "REGIONE": "Lombardia", "NOME": "Svincolo \"Monteruscello Sud\"", "STRADA": "SS7quater", "DUREZIONE": "Nord" }, "geometry": { "type": "Point", "coordinates": [ 14.085882, 40.858594 ] } },
+{ "type": "Feature", "properties": { "ID": 13, "COM_SERV": "Monte di Procida", "GATE": "G05E1", "REGIONE": "Abruzzo, Molise", "NOME": "Svincolo \"Cuma/Arco Felice\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.08387, 40.841572 ] } },
+{ "type": "Feature", "properties": { "ID": 1, "COM_SERV": "Giugliano in Campania", "GATE": "G02N", "REGIONE": "Trento, Bolzano", "NOME": "Svincolo \"Licola\"", "STRADA": "SS7quater", "DUREZIONE": "Nord" }, "geometry": { "type": "Point", "coordinates": [ 14.081666, 40.889134 ] } },
+{ "type": "Feature", "properties": { "ID": 2, "COM_SERV": "Quarto", "GATE": "G03N", "REGIONE": "Toscana", "NOME": "Svincolo \"Quarto\"", "STRADA": "SS7quater", "DUREZIONE": "Nord" }, "geometry": { "type": "Point", "coordinates": [ 14.092727, 40.880911 ] } },
+{ "type": "Feature", "properties": { "ID": 5, "COM_SERV": "Napoli Bagnoli", "GATE": "G07E", "REGIONE": "Basilicata, Calabria", "NOME": "Svincolo \"Agnano\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.16316, 40.838702 ] } },
+{ "type": "Feature", "properties": { "ID": 6, "COM_SERV": "Napoli Fuorigrotta A", "GATE": "G08O", "REGIONE": "Lazio", "NOME": "Svincolo \"Italia90\"", "STRADA": "A56", "DUREZIONE": "Ovest" }, "geometry": { "type": "Point", "coordinates": [ 14.177966, 40.83577 ] } },
+{ "type": "Feature", "properties": { "ID": 7, "COM_SERV": "Napoli Fuorigrotta B", "GATE": "G09O", "REGIONE": "Lazio", "NOME": "Svincolo \"Fuorigrotta\"", "STRADA": "A56", "DUREZIONE": "Ovest" }, "geometry": { "type": "Point", "coordinates": [ 14.19126, 40.83571 ] } },
+{ "type": "Feature", "properties": { "ID": 8, "COM_SERV": "Napoli Pianura", "GATE": "G10E", "REGIONE": "Puglia", "NOME": "Svincolo \"Vomero\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.21694, 40.843454 ] } },
+{ "type": "Feature", "properties": { "ID": 9, "COM_SERV": "Napoli Soccavo", "GATE": "G11E", "REGIONE": "Emilia Romagna", "NOME": "Svincolo \"Camaldoli\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.220616, 40.854415 ] } },
+{ "type": "Feature", "properties": { "ID": 10, "COM_SERV": "Napoli Vomero", "GATE": "G12E", "REGIONE": "Piemonte, Valle d'Aosta", "NOME": "Svincolo \"Arenella\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.233235, 40.858479 ] } },
+{ "type": "Feature", "properties": { "ID": 11, "COM_SERV": "Napoli Chiaiano,Napoli Arenella,Marano di Napoli", "GATE": "G13E", "REGIONE": "Friuli Venezia Giulia, Veneto, Liguria", "NOME": "Svincolo \"Capodimonte\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.245277, 40.866527 ] } },
+{ "type": "Feature", "properties": { "ID": 12, "COM_SERV": "Napoli Montecalvario,Napoli Chiaia,Napoli San Ferdinando,Napoli Montecalvario", "GATE": "G14E", "REGIONE": "Sicilia", "NOME": "Ingresso A3 Via Marina", "STRADA": "A3", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.28901, 40.841924 ] } },
+{ "type": "Feature", "properties": { "ID": 14, "COM_SERV": "Bacoli", "GATE": "G05E2", "REGIONE": "Abruzzo, Molise", "NOME": "Svincolo \"Cuma/Arco Felice\"", "STRADA": "A56", "DUREZIONE": "Est" }, "geometry": { "type": "Point", "coordinates": [ 14.093181191309524, 40.839783400588558 ] } }
+]
+}

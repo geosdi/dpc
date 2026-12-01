@@ -1,19 +1,19 @@
 {
-  "formatVersion": 2,
-  "name": "Mappa Allontanamenti",
-  "description": "Piano di allontanamento dei Campi Flegrei",
-  "layers": [],
-  "evacuation": {
-    "localities": "./assets/allontanamenti-plugin/files/comuni.geojson",
-    "assisted": {
-      "waitingAreas": "./assets/allontanamenti-plugin/files/assistito/aree_attesa_cf.geojson",
-      "meetingAreas": "./assets/allontanamenti-plugin/files/assistito/aree_incontro_cf.geojson",
-      "outbound": "./assets/allontanamenti-plugin/files/assistito/andata.geojson",
-      "return": "./assets/allontanamenti-plugin/files/assistito/ritorno.geojson"
-    },
-    "autonomous": {
-      "gates": "./assets/allontanamenti-plugin/files/autonomo/gate_I_livello_cf.geojson",
-      "routes": "./assets/allontanamenti-plugin/files/autonomo/dissolve_perc_auto.geojson"
+    "formatVersion": 2,
+    "name": "Mappa Allontanamenti",
+    "description": "Piano di allontanamento dei Campi Flegrei",
+    "layers": [],
+    "evacuation": {
+        "localities": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/comuni.geojson",
+        "assisted": {
+            "waitingAreas": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/assistito/aree_attesa_cf.geojson",
+            "meetingAreas": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/assistito/aree_incontro_cf.geojson",
+            "outbound": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/assistito/andata.geojson",
+            "return": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/assistito/ritorno.geojson"
+        },
+        "autonomous": {
+            "gates": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/autonomo/gate_I_livello_cf.geojson",
+            "routes": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/allontanamenti/files/autonomo/dissolve_perc_auto.geojson"
+        }
     }
-  }
 }
