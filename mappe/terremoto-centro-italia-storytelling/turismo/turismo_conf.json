@@ -1,0 +1,35 @@
+{
+  "formatVersion": 2,
+  "name": "Turismo",
+  "navigationGuide": {
+    "header": "Guida alla navigazione",
+    "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_turismo/guide_turismo.html"
+  },
+  "featureInfo": {
+    "header": {
+      "properties": [
+        {
+          "label": "Turismo"
+        }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "key": "e8595925-03e0-401f-8aac-08e0a6179ac2",
+      "label": "Comuni terremoto",
+      "visible": true,
+      "download": true,
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_turismo/dati/Comuni_terremoto.geojson",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/turismo/comuni_style.json"
+    },
+    {
+      "key": "b6930d24-5c1a-42b8-bfdd-db7c8549edf7",
+      "label": "Turismo",
+      "visible": true,
+      "download": true,
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/mappa_turismo/dati/ComuniTurismo.geojson",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/turismo/turismo_style.json"
+    }
+  ]
+}

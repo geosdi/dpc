@@ -1,0 +1,151 @@
+{
+  "title": "Le caratteristiche dei territori colpiti",
+  "subtitle": "TERREMOTO CENTRO ITALIA",
+  "link": {
+    "url": "https://www.protezionecivile.gov.it",
+    "label": "www.protezionecivile.gov.it"
+  },
+  "regions": ["Abruzzo", "Marche", "Umbria", "Lazio"],
+  "cover": {
+    "image": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/copertina_istat_destra.jpg",
+    "html": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/copertina/testostory.html"
+  },
+  "pages": [
+    {
+      "title": "Demografia",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/demografia/demografia_conf.json",
+      "view": {
+        "x": 13.5225,
+        "y": 42.9242,
+        "zoom": 9.2478,
+        "basemap": "GOOGLE_SATELLITE"
+      },
+      "images": {
+        "Abruzzo": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/abruzzo/1pop_res_abruzzo.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/abruzzo/5pop_res_per_classi_anagr_abruzzo.jpg"
+        ],
+        "Marche": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/marche/3pop_res_marche.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/marche/7pop_res_per_classi_anagr_marche.jpg"
+        ],
+        "Umbria": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/umbria/4pop_res_umbria.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/umbria/8pop_res_per_classi_anagr_umbria.jpg"
+        ],
+        "Lazio": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/lazio/2pop_res_lazio.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/demografia/lazio/6pop_res_per_classi_anagr_lazio.jpg"
+        ]
+      }
+    },
+    {
+      "title": "Attività Produttive",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/attivita_produttive/attivita_produttive_conf.json",
+      "view": {
+        "x": 13.5225,
+        "y": 42.9242,
+        "zoom": 9.2478,
+        "basemap": "GOOGLE_SATELLITE"
+      },
+      "images": {
+        "Abruzzo": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/abruzzo/1az_agric_zootecniche_abruzzo.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/abruzzo/5imprese_attive_abruzzo.jpg"
+        ],
+        "Marche": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/marche/3az_agric_zootecniche_marche.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/marche/7imprese_attive_marche.jpg"
+        ],
+        "Umbria": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/umbria/4az_agric_zootecniche_umbria.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/umbria/8imprese_attive_umbria.jpg"
+        ],
+        "Lazio": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/lazio/2az_agric_zootecniche_lazio.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/att_produttive/lazio/6imprese_attive_lazio.jpg"
+        ]
+      }
+    },
+    {
+      "title": "Istruzione",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/istruzione/istruzione_conf.json",
+      "view": {
+        "x": 13.5225,
+        "y": 42.9242,
+        "zoom": 9.2478,
+        "basemap": "GOOGLE_SATELLITE"
+      },
+      "images": {
+        "Abruzzo": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/abruzzo/1istituti_scolastici_abruzzo.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/abruzzo/5studenti_iscritti_abruzzo.jpg"
+        ],
+        "Marche": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/marche/3istituti_scolastici_marche.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/marche/7studenti_iscritti_marche.jpg"
+        ],
+        "Umbria": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/umbria/4istituti_scolastici_umbria.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/umbria/8studenti_iscritti_umbria.jpg"
+        ],
+        "Lazio": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/lazio/2istituti_scolastici_lazio.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/istruzione/lazio/6studenti_iscritti_lazio.jpg"
+        ]
+      }
+    },
+    {
+      "title": "Turismo",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/turismo/turismo_conf.json",
+      "view": {
+        "x": 13.5225,
+        "y": 42.9242,
+        "zoom": 9.2478,
+        "basemap": "GOOGLE_SATELLITE"
+      },
+      "images": {
+        "Abruzzo": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/abruzzo/1esercizi_ricettivi_abruzzo.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/abruzzo/5presenze_esercizi_ricettivi_abruzzo.jpg"
+        ],
+        "Marche": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/marche/3esercizi_ricettivi_marche.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/marche/7presenze_esercizi_ricettivi_marche.jpg"
+        ],
+        "Umbria": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/umbria/4esercizi_ricettivi_umbria.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/umbria/8presenze_esercizi_ricettivi_umbria.jpg"
+        ],
+        "Lazio": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/lazio/2esercizi_ricettivi_lazio.jpg",
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/turismo/lazio/6presenze_esercizi_ricettivi_lazio.jpg"
+        ]
+      }
+    },
+    {
+      "title": "Cultura",
+      "map": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-centro-italia-storytelling/cultura/cultura_conf.json",
+      "view": {
+        "x": 13.5225,
+        "y": 42.9242,
+        "zoom": 9.2478,
+        "basemap": "GOOGLE_SATELLITE"
+      },
+      "images": {
+        "Abruzzo": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/cultura/abruzzo/1luoghi_cultura_abruzzo.jpg"
+        ],
+        "Marche": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/cultura/marche/3luoghi_cultura_marche.jpg"
+        ],
+        "Umbria": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/cultura/umbria/4luoghi_cultura_umbria.jpg"
+        ],
+        "Lazio": [
+          "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/images/cultura/lazio/2luoghi_cultura_lazio.jpg"
+        ]
+      }
+    }
+  ]
+}
