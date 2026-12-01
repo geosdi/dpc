@@ -1,0 +1,89 @@
+{
+  "formatVersion": 2,
+  "name": "Settimana Nazionale della Protezione Civile 2023",
+  "description": "Tutti gli eventi sul territorio",
+  "featureInfo": {
+    "view": "sidebar",
+    "card": "spc"
+  },
+  "layers": [
+    {
+      "key": "e013c417-29ba-413a-80ae-c6764b578907",
+      "label": "Eventi",
+      "visible": true,
+      "download": true,
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/iniziative/settimana-della-protezione-civile/2023/settimana-protezione-civile-data.json",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/iniziative/settimana_protezione_civile/settimana_style.json"
+    }
+  ],
+  "filters": {
+    "fields": [
+      {
+        "key": "regione",
+        "label": "spcFilters.regione"
+      },
+      {
+        "key": "provincia",
+        "label": "spcFilters.provincia"
+      },
+      {
+        "key": "comune",
+        "label": "spcFilters.comune"
+      },
+      {
+        "key": "date",
+        "label": "spcFilters.chooseDate",
+        "input": "date",
+        "on": ["data_1", "data_2", "data_3", "data_4", "data_5", "data_6", "data_7"],
+        "any": true
+      },
+      {
+        "key": "tipologia",
+        "label": "spcFilters.eventType",
+        "input": "multiselect",
+        "on": ["tipologia_altro"],
+        "options": [
+          {
+            "label": "Esposizione",
+            "value": "Mostra / Esposizione"
+          },
+          "Incontro tecnico",
+          {
+            "label": "Attività istituzionale",
+            "value": "Incontro pubblico"
+          },
+          {
+            "label": "Convegno",
+            "value": "Convegno / Conferenza"
+          },
+          {
+            "label": "Open Day",
+            "value": "Workshop"
+          },
+          "Iniziative per le scuole",
+          {
+            "label": "Esercitazione",
+            "value": "Esercitazione di protezione civile"
+          },
+          {
+            "label": "Attività formativa",
+            "value": "Laboratorio / Attività formative"
+          },
+          "Altro"
+        ]
+      },
+      {
+        "key": "dipartimento",
+        "label": "spcFilters.organizer",
+        "input": "multiselect",
+        "on": ["organizzatore", "organizzazioni_collaborazione"],
+        "any": true,
+        "options": [
+          "Dipartimento della Protezione Civile",
+          "Altri enti, istituzioni, organizzazioni"
+        ]
+      }
+    ],
+    "totalLabel": "spcFilters.totEvents"
+  }
+}
