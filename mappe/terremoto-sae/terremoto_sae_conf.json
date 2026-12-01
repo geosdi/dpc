@@ -1,0 +1,35 @@
+{
+  "formatVersion": 2,
+  "name": "Le soluzioni abitative in emergenza",
+  "navigationGuide": {
+    "header": "Guida alla navigazione",
+    "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_4/navigation_guide.html"
+  },
+  "featureInfo": {
+    "header": {
+      "properties": [
+        {
+          "label": "Le soluzioni abitative in emergenza"
+        }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "key": "6f48c9f0-7a00-42ee-a0aa-70732f35604c",
+      "label": "Comuni terremoto",
+      "visible": true,
+      "download": true,
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/Comuni_terremoto.geojson",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-sae/sae_comuni_style.json"
+    },
+    {
+      "key": "a8fba4ec-b487-4cc4-a345-b278f0299201",
+      "label": "SAE",
+      "visible": true,
+      "download": true,
+      "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/SAE_Comunicazione_1.geojson",
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/terremoto-sae/sae_style.json"
+    }
+  ]
+}

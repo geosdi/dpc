@@ -1,0 +1,48 @@
+{
+  "rules": [
+    {
+      "when": {
+        "Stato_di_avanzamento": "Consegna al sindaco "
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/ico_consegna.png",
+          "size": [24, 24]
+        }
+      }
+    },
+    {
+      "when": {
+        "Stato_di_avanzamento": "Consegna area idonea "
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/ico_idonea.png",
+          "size": [24, 24]
+        }
+      }
+    },
+    {
+      "when": {
+        "Stato_di_avanzamento": "Fine Installazione"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/ico_fine_install.png",
+          "size": [24, 24]
+        }
+      }
+    },
+    {
+      "when": {
+        "Stato_di_avanzamento": "Inizio Installazione"
+      },
+      "style": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/soluzioni_emergenza/dati/ico_inizio_install.png",
+          "size": [24, 24]
+        }
+      }
+    }
+  ]
+}
