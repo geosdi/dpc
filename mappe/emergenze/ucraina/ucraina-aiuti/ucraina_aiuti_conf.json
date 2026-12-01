@@ -4,7 +4,7 @@
   "description": "L'impegno del sistema italiano di protezione civile nell’assistenza umanitaria",
   "info": {
     "header": "Aiuti umanitari",
-    "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/ucraina-aiuti/informazioni.html"
+    "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/ucraina/ucraina-aiuti/informazioni.html"
   },
   "layers": [
     {
@@ -13,7 +13,7 @@
       "visible": true,
       "download": true,
       "url": "https://raw.githubusercontent.com/pcm-dpc/dati-ucraina-2022/master/aiuti-umanitari/dati/dpc-ukr-2022--aiuti-umanitari.json",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/ucraina-aiuti/ucraina_aiuti_style.json"
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/emergenze/ucraina/ucraina-aiuti/ucraina_aiuti_style.json"
     }
   ]
 }
