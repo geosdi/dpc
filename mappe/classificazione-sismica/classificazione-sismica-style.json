@@ -68,7 +68,19 @@
         }
       },
       "style": {
-        "fillColor": "#fc5400"
+        "fillColor": "#fc5400",
+        "pattern": {
+          "type": "stripe",
+          "options": {
+            "weight": 3,
+            "spaceWeight": 3,
+            "color": "#fc5400",
+            "spaceColor": "#fca800",
+            "opacity": 1,
+            "spaceOpacity": 1,
+            "angle": 45
+          }
+        }
       },
       "legend": "Zona 1-2A"
     },
@@ -194,7 +206,19 @@
         }
       },
       "style": {
-        "fillColor": "#fc9c00"
+        "fillColor": "#fc9c00",
+        "pattern": {
+          "type": "stripe",
+          "options": {
+            "weight": 3,
+            "spaceWeight": 3,
+            "color": "#fc7c00",
+            "spaceColor": "#fcfc00",
+            "opacity": 1,
+            "spaceOpacity": 1,
+            "angle": 45
+          }
+        }
       },
       "legend": "Zona 2A-3A-3B"
     },
@@ -208,7 +232,19 @@
         }
       },
       "style": {
-        "fillColor": "#fcd800"
+        "fillColor": "#fcd800",
+        "pattern": {
+          "type": "stripe",
+          "options": {
+            "weight": 2,
+            "spaceWeight": 4,
+            "color": "#fc7c00",
+            "spaceColor": "#fcfc00",
+            "opacity": 1,
+            "spaceOpacity": 1,
+            "angle": 45
+          }
+        }
       },
       "legend": "Zona 2B-3A"
     },
@@ -236,7 +272,20 @@
         }
       },
       "style": {
-        "fillColor": "#fcfc00"
+        "fillColor": "#fcfc00",
+        "pattern": {
+          "type": "point",
+          "options": {
+            "weight": 3,
+            "spaceWeight": 3,
+            "color": "#e4d400",
+            "spaceColor": "#fcfc00",
+            "opacity": 1,
+            "spaceOpacity": 1,
+            "width": 6,
+            "height": 6
+          }
+        }
       },
       "legend": "Zona 3S"
     },
