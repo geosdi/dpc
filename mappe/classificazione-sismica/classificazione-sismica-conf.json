@@ -50,8 +50,7 @@
     "fields": [
       {
         "key": "COMUNE",
-        "label": "Comune",
-        "urlParam": "comune"
+        "label": "Comune"
       }
     ]
   }
