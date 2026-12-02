@@ -11,7 +11,7 @@
       "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-style.json",
       "join": [
         {
-          "title": "Classificazione Sismica",
+          "name": "classificazione_sismica",
           "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
           "dataKey": "COD_ISTAT_COMUNE",
           "layerKey": "com_istat_code_2024_num",
