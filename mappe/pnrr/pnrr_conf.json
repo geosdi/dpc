@@ -27,7 +27,7 @@
       "join": [
         {
           "name": "progetti",
-          "listLabel": "Totale Progetti",
+          "totalLabel": "Totale Progetti",
           "url": "https://raw.githubusercontent.com/geosdi/pnrr/refs/heads/main/dati_PNRR_TabellaBase.json",
           "dataKey": "PROCOM ISTAT_numero",
           "layerKey": "com_istat_code_2024_num",
