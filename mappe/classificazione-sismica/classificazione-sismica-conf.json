@@ -14,9 +14,147 @@
           "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
           "dataKey": "COD_ISTAT_COMUNE",
           "layerKey": "com_istat_code_2024_num",
-          "labelKey": "COD_ISTAT_COMUNE"
+          "labelKey": "COD_ISTAT_COMUNE",
+          "aggregates": {
+            "righe": {
+              "count": true
+            },
+            "zona_1": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "1"
+              }
+            },
+            "zona_1a": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "1a"
+              }
+            },
+            "zona_1b": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "1b"
+              }
+            },
+            "zona_1_2A": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "1-2A"
+              }
+            },
+            "zona_2a": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2a"
+              }
+            },
+            "zona_2": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2"
+              }
+            },
+            "zona_2A": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2A"
+              }
+            },
+            "zona_2A_2B": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2A-2B"
+              }
+            },
+            "zona_2b": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2b"
+              }
+            },
+            "zona_2B": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2B"
+              }
+            },
+            "zona_2c": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2c"
+              }
+            },
+            "zona_2d": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2d"
+              }
+            },
+            "zona_2A_3A_3B": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2A-3A-3B"
+              }
+            },
+            "zona_2B_3A": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "2B-3A"
+              }
+            },
+            "zona_3": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3"
+              }
+            },
+            "zona_3S": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3S"
+              }
+            },
+            "zona_3a": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3a"
+              }
+            },
+            "zona_3A": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3A"
+              }
+            },
+            "zona_3A_3B": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3A-3B"
+              }
+            },
+            "zona_3b": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3b"
+              }
+            },
+            "zona_3B": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "3B"
+              }
+            },
+            "zona_4": {
+              "count": true,
+              "when": {
+                "ZONA_SISMICA": "4"
+              }
+            }
+          }
         }
-      ]
+      ],
+      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-style.json"
     }
   ]
 }

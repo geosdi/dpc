@@ -1,0 +1,328 @@
+{
+  "rules": [
+    {
+      "when": {
+        "righe": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "color": "#ffffff",
+        "weight": 0.2,
+        "opacity": 0.6,
+        "fillOpacity": 0.85
+      }
+    },
+    {
+      "when": {
+        "zona_1": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fc5400"
+      },
+      "legend": "Zona 1"
+    },
+    {
+      "when": {
+        "zona_1a": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fc6000"
+      },
+      "legend": "Zona 1a"
+    },
+    {
+      "when": {
+        "zona_1b": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fc6000"
+      },
+      "legend": "Zona 1b"
+    },
+    {
+      "when": {
+        "zona_1_2A": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fc5400"
+      },
+      "legend": "Zona 1-2A"
+    },
+    {
+      "when": {
+        "zona_2a": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#e48800"
+      },
+      "legend": "Zona 2a"
+    },
+    {
+      "when": {
+        "zona_2": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#e49800"
+      },
+      "legend": "Zona 2"
+    },
+    {
+      "when": {
+        "zona_2A": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fca800"
+      },
+      "legend": "Zona 2A"
+    },
+    {
+      "when": {
+        "zona_2A_2B": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcd07c"
+      },
+      "legend": "Zona 2A-2B"
+    },
+    {
+      "when": {
+        "zona_2b": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fce488"
+      },
+      "legend": "Zona 2b"
+    },
+    {
+      "when": {
+        "zona_2B": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fce8ac"
+      },
+      "legend": "Zona 2B"
+    },
+    {
+      "when": {
+        "zona_2c": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fce8ac"
+      },
+      "legend": "Zona 2c"
+    },
+    {
+      "when": {
+        "zona_2d": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcecc0"
+      },
+      "legend": "Zona 2d"
+    },
+    {
+      "when": {
+        "zona_2A_3A_3B": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fc9c00"
+      },
+      "legend": "Zona 2A-3A-3B"
+    },
+    {
+      "when": {
+        "zona_2B_3A": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcd800"
+      },
+      "legend": "Zona 2B-3A"
+    },
+    {
+      "when": {
+        "zona_3": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#e4d400"
+      },
+      "legend": "Zona 3"
+    },
+    {
+      "when": {
+        "zona_3S": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcfc00"
+      },
+      "legend": "Zona 3S"
+    },
+    {
+      "when": {
+        "zona_3a": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#ccfc70"
+      },
+      "legend": "Zona 3a"
+    },
+    {
+      "when": {
+        "zona_3A": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#dcfc70"
+      },
+      "legend": "Zona 3A"
+    },
+    {
+      "when": {
+        "zona_3A_3B": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcfcbc"
+      },
+      "legend": "Zona 3A-3B"
+    },
+    {
+      "when": {
+        "zona_3b": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcfcc8"
+      },
+      "legend": "Zona 3b"
+    },
+    {
+      "when": {
+        "zona_3B": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#fcfccc"
+      },
+      "legend": "Zona 3B"
+    },
+    {
+      "when": {
+        "zona_4": {
+          "range": [
+            1,
+            null
+          ]
+        }
+      },
+      "style": {
+        "fillColor": "#c8c8c8"
+      },
+      "legend": "Zona 4"
+    }
+  ]
+}
