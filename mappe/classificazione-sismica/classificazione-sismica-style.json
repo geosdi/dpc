@@ -2,11 +2,8 @@
   "rules": [
     {
       "when": {
-        "righe": {
-          "range": [
-            1,
-            null
-          ]
+        "zona": {
+          "exists": true
         }
       },
       "style": {
@@ -18,12 +15,7 @@
     },
     {
       "when": {
-        "zona_1": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "1"
       },
       "style": {
         "fillColor": "#fe5500",
@@ -33,12 +25,7 @@
     },
     {
       "when": {
-        "zona_1a": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "1a"
       },
       "style": {
         "fillColor": "#fe6300",
@@ -48,12 +35,7 @@
     },
     {
       "when": {
-        "zona_1b": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "1b"
       },
       "style": {
         "fillColor": "#fe6300",
@@ -63,12 +45,7 @@
     },
     {
       "when": {
-        "zona_1_2A": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "1-2A"
       },
       "style": {
         "fillColor": "#ff5400",
@@ -92,12 +69,7 @@
     },
     {
       "when": {
-        "zona_2a": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2a"
       },
       "style": {
         "fillColor": "#e58a00",
@@ -107,12 +79,7 @@
     },
     {
       "when": {
-        "zona_2": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2"
       },
       "style": {
         "fillColor": "#e49800",
@@ -122,12 +89,7 @@
     },
     {
       "when": {
-        "zona_2A": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2A"
       },
       "style": {
         "fillColor": "#fdaa00",
@@ -137,12 +99,7 @@
     },
     {
       "when": {
-        "zona_2A_2B": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2A-2B"
       },
       "style": {
         "fillColor": "#fed27f",
@@ -152,12 +109,7 @@
     },
     {
       "when": {
-        "zona_2b": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2b"
       },
       "style": {
         "fillColor": "#fee58b",
@@ -167,12 +119,7 @@
     },
     {
       "when": {
-        "zona_2B": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2B"
       },
       "style": {
         "fillColor": "#feeaaf",
@@ -182,12 +129,7 @@
     },
     {
       "when": {
-        "zona_2c": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2c"
       },
       "style": {
         "fillColor": "#feeaaf",
@@ -197,12 +139,7 @@
     },
     {
       "when": {
-        "zona_2d": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2d"
       },
       "style": {
         "fillColor": "#ffeec2",
@@ -212,12 +149,7 @@
     },
     {
       "when": {
-        "zona_2A_3A_3B": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2A-3A-3B"
       },
       "style": {
         "fillColor": "#ff7d00",
@@ -241,12 +173,7 @@
     },
     {
       "when": {
-        "zona_2B_3A": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "2B-3A"
       },
       "style": {
         "fillColor": "#fbff00",
@@ -270,12 +197,7 @@
     },
     {
       "when": {
-        "zona_3": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3"
       },
       "style": {
         "fillColor": "#e4d500",
@@ -285,12 +207,7 @@
     },
     {
       "when": {
-        "zona_3S": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3S"
       },
       "style": {
         "fillColor": "#fbff00",
@@ -310,12 +227,7 @@
     },
     {
       "when": {
-        "zona_3a": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3a"
       },
       "style": {
         "fillColor": "#cffe72",
@@ -325,12 +237,7 @@
     },
     {
       "when": {
-        "zona_3A": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3A"
       },
       "style": {
         "fillColor": "#dffe72",
@@ -340,12 +247,7 @@
     },
     {
       "when": {
-        "zona_3A_3B": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3A-3B"
       },
       "style": {
         "fillColor": "#feffbd",
@@ -355,12 +257,7 @@
     },
     {
       "when": {
-        "zona_3b": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3b"
       },
       "style": {
         "fillColor": "#fffec8",
@@ -370,12 +267,7 @@
     },
     {
       "when": {
-        "zona_3B": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "3B"
       },
       "style": {
         "fillColor": "#fffece",
@@ -385,12 +277,7 @@
     },
     {
       "when": {
-        "zona_4": {
-          "range": [
-            1,
-            null
-          ]
-        }
+        "zona": "4"
       },
       "style": {
         "fillColor": "#cbcbcb",
