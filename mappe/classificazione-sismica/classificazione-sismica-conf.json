@@ -52,8 +52,7 @@
         "key": "COMUNE",
         "label": "Comune",
         "urlParam": "comune"
-      },
-      "name"
+      }
     ]
   }
 }
