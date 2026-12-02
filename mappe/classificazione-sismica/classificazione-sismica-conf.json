@@ -45,5 +45,10 @@
       },
       "featureInfo": false
     }
-  ]
+  ],
+  "filters": {
+    "fields": [
+      { "key": "COMUNE", "label": "Comune", "urlParam": "comune" }
+    ]
+  }
 }
