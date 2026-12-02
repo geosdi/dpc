@@ -22,21 +22,28 @@
             }
           }
         }
-      ]
+      ],
+      "tooltip": {
+        "properties": [
+          {
+            "key": "name"
+          }
+        ]
+      }
     },
     {
       "key": "2cee869c-8d8e-4d96-8e46-5ca64e8c80d4",
       "label": "Confini regionali",
       "visible": true,
       "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-confini-regionali.geojson",
-      "featureInfo": false,
       "style": {
         "default": {
           "color": "#2b2b2b",
           "weight": 0.8,
           "opacity": 1
         }
-      }
+      },
+      "featureInfo": false
     }
   ]
 }
