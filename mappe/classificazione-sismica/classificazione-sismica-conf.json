@@ -1,0 +1,22 @@
+{
+  "formatVersion": 2,
+  "name": "Classificazione Sismica",
+  "description": "",
+  "layers": [
+    {
+      "key": "c680c19e-d0e3-484e-8f5c-292e20c05e50",
+      "label": "Comuni",
+      "visible": true,
+      "url": "https://raw.githubusercontent.com/geosdi/geosdi-data/refs/heads/main/limits_IT_municipalities.topo.json",
+      "join": [
+        {
+          "title": "Classificazione Sismica",
+          "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
+          "dataKey": "COD_ISTAT_COMUNE",
+          "layerKey": "com_istat_code_2024_num",
+          "labelKey": "COD_ISTAT_COMUNE"
+        }
+      ]
+    }
+  ]
+}
