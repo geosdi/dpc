@@ -9,11 +9,6 @@
         {
           "key": "COMUNE",
           "label": "Comune"
-        },
-        {
-          "key": "progetti",
-          "label": "Progetti",
-          "htmlTag": "h3"
         }
       ]
     }

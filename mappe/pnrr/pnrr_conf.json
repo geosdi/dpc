@@ -117,11 +117,6 @@
           "key": "reg_name",
           "label": "Regione",
           "htmlTag": "h3"
-        },
-        {
-          "key": "progetti",
-          "label": "Progetti",
-          "htmlTag": "h3"
         }
       ]
     }
