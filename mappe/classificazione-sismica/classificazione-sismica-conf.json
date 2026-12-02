@@ -48,7 +48,12 @@
   ],
   "filters": {
     "fields": [
-      { "key": "COMUNE", "label": "Comune", "urlParam": "comune" }
+      {
+        "key": "COMUNE",
+        "label": "Comune",
+        "urlParam": "comune"
+      },
+      "name"
     ]
   }
 }
