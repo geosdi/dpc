@@ -1,18 +1,11 @@
 {
+  "default": {
+    "weight": 0.8,
+    "opacity": 1,
+    "fillOpacity": 1,
+    "smoothFactor": 0.3
+  },
   "rules": [
-    {
-      "when": {
-        "zona": {
-          "exists": true
-        }
-      },
-      "style": {
-        "weight": 0.8,
-        "opacity": 1,
-        "fillOpacity": 1,
-        "smoothFactor": 0.3
-      }
-    },
     {
       "when": {
         "zona": "1"
