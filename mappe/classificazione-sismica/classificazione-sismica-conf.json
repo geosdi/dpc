@@ -2,6 +2,21 @@
   "formatVersion": 2,
   "name": "Classificazione Sismica",
   "description": "Classificazione Sismica al 31 maggio 2025",
+  "featureInfo": {
+    "header": {
+      "properties": [
+        {
+          "key": "name",
+          "label": "Comune"
+        },
+        {
+          "key": "prov_name",
+          "label": "Provincia",
+          "htmlTag": "h3"
+        }
+      ]
+    }
+  },
   "layers": [
     {
       "key": "c680c19e-d0e3-484e-8f5c-292e20c05e50",
@@ -15,7 +30,6 @@
           "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
           "dataKey": "COD_ISTAT_COMUNE",
           "layerKey": "com_istat_code_2024_num",
-          "labelKey": "COMUNE",
           "aggregates": {
             "zona": {
               "value": "ZONA_SISMICA"
