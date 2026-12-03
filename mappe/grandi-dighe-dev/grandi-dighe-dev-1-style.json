@@ -1,0 +1,9 @@
+{
+  "default" : {
+    "fillColor" : "#987db7",
+    "weight" : 1.5,
+    "opacity" : 0.9,
+    "fillOpacity" : 0.5,
+    "color" : "black"
+  }
+}
