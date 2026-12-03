@@ -1,16 +1,9 @@
 {
-  "rules" : [ {
-    "when" : {
-      "idDiga" : {
-        "exists" : true
-      }
-    },
-    "style" : {
-      "fillColor" : "#ff0000",
-      "weight" : 0.5,
-      "opacity" : 0.9,
-      "fillOpacity" : 0.3,
-      "color" : "black"
-    }
-  } ]
+  "default": {
+    "fillColor": "#ff0000",
+    "weight": 0.5,
+    "opacity": 0.9,
+    "fillOpacity": 0.3,
+    "color": "black"
+  }
 }
