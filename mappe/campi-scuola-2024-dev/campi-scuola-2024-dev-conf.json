@@ -1,0 +1,37 @@
+{
+  "formatVersion" : 2,
+  "name" : "Campi scuola 2024 – Anch'io sono la protezione civile",
+  "description" : "Campi scuola-Edizione 2024",
+  "filters" : {
+    "fields" : [ {
+      "key" : "regione",
+      "label" : "Regione",
+      "on" : [ "Regione" ]
+    }, {
+      "key" : "provincia",
+      "label" : "Sigla provincia",
+      "on" : [ "Provincia" ],
+      "match" : "eq"
+    }, {
+      "key" : "comune",
+      "label" : "Comune",
+      "on" : [ "Comune" ]
+    } ],
+    "totalLabel" : "Totale",
+    "excludeLayers" : [ 1 ]
+  },
+  "featureInfo" : {
+    "header" : {
+      "properties" : [ {
+        "label" : "Campi scuola"
+      } ]
+    }
+  },
+  "layers" : [ {
+    "key" : "21761cb4-3adb-44a3-bdf3-6a037a9b81b3",
+    "label" : "Campi scuola",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/campi-scuola-2024-dev/campi-scuola-2024-dev-1-campi-scuola-2024-1-campi_scuola_2024.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/campi-scuola-2024-dev/campi-scuola-2024-dev-1-style.json"
+  } ]
+}
