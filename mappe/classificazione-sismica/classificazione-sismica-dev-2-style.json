@@ -1,0 +1,8 @@
+{
+  "default" : {
+    "color" : "#2b2b2b",
+    "weight" : 0.8,
+    "opacity" : 1
+  },
+  "rules" : [ ]
+}
