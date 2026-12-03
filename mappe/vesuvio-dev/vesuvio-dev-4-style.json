@@ -1,0 +1,19 @@
+{
+  "rules" : [ {
+    "when" : {
+      "Area_di_attesa" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "shape" : "square",
+      "fillColor" : "#749cd8",
+      "color" : "#000000",
+      "weight" : 1,
+      "opacity" : 1,
+      "fillOpacity" : 0.8,
+      "radius" : 7
+    },
+    "legend" : "Area di attesa"
+  } ]
+}

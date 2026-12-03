@@ -1,0 +1,19 @@
+{
+  "rules" : [ {
+    "when" : {
+      "Mezzo di trasporto" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "shape" : "circle",
+      "fillColor" : "#688a50",
+      "color" : "#000000",
+      "weight" : 1,
+      "opacity" : 1,
+      "fillOpacity" : 1,
+      "radius" : 6
+    },
+    "legend" : "Area di incontro"
+  } ]
+}

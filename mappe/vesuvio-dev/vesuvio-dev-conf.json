@@ -1,0 +1,40 @@
+{
+  "formatVersion" : 2,
+  "name" : "Mappa pianificazione nazionale Vesuvio",
+  "description" : "Rischio vulcanico",
+  "logo" : {
+    "secondary" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/rischi/Piano%20Nazionale%20Campi%20Flegrei/logo_regione_campania.png"
+  },
+  "featureInfo" : {
+    "pick" : "clicked"
+  },
+  "layers" : [ {
+    "key" : "b6e9bebc-1fa0-49e4-918e-fd7432415f44",
+    "label" : "Zona Rossa",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-1-piano_naz_ves_dati_z_rossa.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-1-style.json"
+  }, {
+    "key" : "a6bd5fd4-38ff-4be3-9389-c952eb174fcb",
+    "label" : "Zona Gialla",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-2-piano_naz_ves_dati_z_gialla.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-2-style.json"
+  }, {
+    "key" : "82ee3b1f-0e6a-4b82-8938-1361c9800821",
+    "label" : "Aree di incontro",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-3-piano_naz_ves_dati_aree_incontro.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-3-style.json"
+  }, {
+    "key" : "fe70e23e-8b21-4b37-a897-430ed5c04bc7",
+    "label" : "Aree di attesa",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-4-piano_naz_ves_dati_aree_attesa.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/vesuvio-dev/vesuvio-dev-4-style.json"
+  } ]
+}
