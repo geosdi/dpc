@@ -1,0 +1,58 @@
+{
+  "rules" : [ {
+    "when" : {
+      "progetti" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "weight" : 0.1,
+      "fillOpacity" : 0.7
+    }
+  }, {
+    "when" : {
+      "progetti" : {
+        "range" : [ 0, 2 ]
+      }
+    },
+    "style" : {
+      "fillColor" : "#83cdff"
+    }
+  }, {
+    "when" : {
+      "progetti" : {
+        "range" : [ 2, 5 ]
+      }
+    },
+    "style" : {
+      "fillColor" : "#009dff"
+    }
+  }, {
+    "when" : {
+      "progetti" : {
+        "range" : [ 5, 10 ]
+      }
+    },
+    "style" : {
+      "fillColor" : "#007dca"
+    }
+  }, {
+    "when" : {
+      "progetti" : {
+        "range" : [ 10, 20 ]
+      }
+    },
+    "style" : {
+      "fillColor" : "#0069a5"
+    }
+  }, {
+    "when" : {
+      "progetti" : {
+        "range" : [ 20, null ]
+      }
+    },
+    "style" : {
+      "fillColor" : "#00507b"
+    }
+  } ]
+}
