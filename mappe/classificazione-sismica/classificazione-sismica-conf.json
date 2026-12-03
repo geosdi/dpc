@@ -15,12 +15,7 @@
           "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
           "dataKey": "COD_ISTAT_COMUNE",
           "layerKey": "com_istat_code_2024_num",
-          "labelKey": "COMUNE",
-          "aggregates": {
-            "zona": {
-              "value": "ZONA_SISMICA"
-            }
-          }
+          "labelKey": "COMUNE"
         }
       ],
       "tooltip": {
@@ -28,6 +23,16 @@
           {
             "key": "name"
           }
+        ]
+      },
+      "featureProperties": {
+        "fields": [
+          "REGIONE",
+          "PROV_CITTA_METROPOLITANA",
+          "SIGLA_PROV",
+          "COMUNE",
+          "COD_ISTAT_COMUNE",
+          "ZONA_SISMICA"
         ]
       }
     },

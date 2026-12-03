@@ -8,7 +8,7 @@
   "rules": [
     {
       "when": {
-        "zona": "1"
+        "ZONA_SISMICA": "1"
       },
       "style": {
         "fillColor": "#fe5500",
@@ -18,7 +18,7 @@
     },
     {
       "when": {
-        "zona": "1a"
+        "ZONA_SISMICA": "1a"
       },
       "style": {
         "fillColor": "#fe6300",
@@ -28,7 +28,7 @@
     },
     {
       "when": {
-        "zona": "1b"
+        "ZONA_SISMICA": "1b"
       },
       "style": {
         "fillColor": "#fe6300",
@@ -38,7 +38,7 @@
     },
     {
       "when": {
-        "zona": "1-2A"
+        "ZONA_SISMICA": "1-2A"
       },
       "style": {
         "fillColor": "#ff5400",
@@ -62,7 +62,7 @@
     },
     {
       "when": {
-        "zona": "2a"
+        "ZONA_SISMICA": "2a"
       },
       "style": {
         "fillColor": "#e58a00",
@@ -72,7 +72,7 @@
     },
     {
       "when": {
-        "zona": "2"
+        "ZONA_SISMICA": "2"
       },
       "style": {
         "fillColor": "#e49800",
@@ -82,7 +82,7 @@
     },
     {
       "when": {
-        "zona": "2A"
+        "ZONA_SISMICA": "2A"
       },
       "style": {
         "fillColor": "#fdaa00",
@@ -92,7 +92,7 @@
     },
     {
       "when": {
-        "zona": "2A-2B"
+        "ZONA_SISMICA": "2A-2B"
       },
       "style": {
         "fillColor": "#fed27f",
@@ -102,7 +102,7 @@
     },
     {
       "when": {
-        "zona": "2b"
+        "ZONA_SISMICA": "2b"
       },
       "style": {
         "fillColor": "#fee58b",
@@ -112,7 +112,7 @@
     },
     {
       "when": {
-        "zona": "2B"
+        "ZONA_SISMICA": "2B"
       },
       "style": {
         "fillColor": "#feeaaf",
@@ -122,7 +122,7 @@
     },
     {
       "when": {
-        "zona": "2c"
+        "ZONA_SISMICA": "2c"
       },
       "style": {
         "fillColor": "#feeaaf",
@@ -132,7 +132,7 @@
     },
     {
       "when": {
-        "zona": "2d"
+        "ZONA_SISMICA": "2d"
       },
       "style": {
         "fillColor": "#ffeec2",
@@ -142,7 +142,7 @@
     },
     {
       "when": {
-        "zona": "2A-3A-3B"
+        "ZONA_SISMICA": "2A-3A-3B"
       },
       "style": {
         "fillColor": "#ff7d00",
@@ -166,7 +166,7 @@
     },
     {
       "when": {
-        "zona": "2B-3A"
+        "ZONA_SISMICA": "2B-3A"
       },
       "style": {
         "fillColor": "#fbff00",
@@ -190,7 +190,7 @@
     },
     {
       "when": {
-        "zona": "3"
+        "ZONA_SISMICA": "3"
       },
       "style": {
         "fillColor": "#e4d500",
@@ -200,7 +200,7 @@
     },
     {
       "when": {
-        "zona": "3S"
+        "ZONA_SISMICA": "3S"
       },
       "style": {
         "fillColor": "#fbff00",
@@ -220,7 +220,7 @@
     },
     {
       "when": {
-        "zona": "3a"
+        "ZONA_SISMICA": "3a"
       },
       "style": {
         "fillColor": "#cffe72",
@@ -230,7 +230,7 @@
     },
     {
       "when": {
-        "zona": "3A"
+        "ZONA_SISMICA": "3A"
       },
       "style": {
         "fillColor": "#dffe72",
@@ -240,7 +240,7 @@
     },
     {
       "when": {
-        "zona": "3A-3B"
+        "ZONA_SISMICA": "3A-3B"
       },
       "style": {
         "fillColor": "#feffbd",
@@ -250,7 +250,7 @@
     },
     {
       "when": {
-        "zona": "3b"
+        "ZONA_SISMICA": "3b"
       },
       "style": {
         "fillColor": "#fffec8",
@@ -260,7 +260,7 @@
     },
     {
       "when": {
-        "zona": "3B"
+        "ZONA_SISMICA": "3B"
       },
       "style": {
         "fillColor": "#fffece",
@@ -270,7 +270,7 @@
     },
     {
       "when": {
-        "zona": "4"
+        "ZONA_SISMICA": "4"
       },
       "style": {
         "fillColor": "#cbcbcb",
