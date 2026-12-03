@@ -1,0 +1,8 @@
+{
+  "default" : {
+    "icon" : {
+      "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/files/terremoto/accoglienza_temporanea/dati/ico_container_sfumatura.png",
+      "size" : [ 24, 24 ]
+    }
+  }
+}

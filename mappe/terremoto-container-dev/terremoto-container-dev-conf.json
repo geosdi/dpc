@@ -1,0 +1,30 @@
+{
+  "formatVersion" : 2,
+  "name" : "Accoglienza temporanea",
+  "navigationGuide" : {
+    "header" : "Guida alla navigazione",
+    "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_3/navigation_guide.html"
+  },
+  "featureInfo" : {
+    "header" : {
+      "properties" : [ {
+        "label" : "L'accoglienza temporanea nei container"
+      } ]
+    }
+  },
+  "layers" : [ {
+    "key" : "0268bd3f-a9bd-4ce5-9491-e28402bb38ce",
+    "label" : "Comuni terremoto",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/terremoto-container-dev/terremoto-container-dev-1-Comuni_terremoto.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/terremoto-container-dev/terremoto-container-dev-1-style.json"
+  }, {
+    "key" : "189d7e11-aeef-4ca7-87c2-03c967d10246",
+    "label" : "Container",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/terremoto-container-dev/terremoto-container-dev-2-Container_finale.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/terremoto-container-dev/terremoto-container-dev-2-style.json"
+  } ]
+}
