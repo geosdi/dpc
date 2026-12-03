@@ -24,6 +24,61 @@
           }
         ]
       },
+      "featureProperties": {
+        "fields": [
+          {
+            "key": "CUP",
+            "fixed": true
+          },
+          {
+            "key": "SOGGETTO ATTUATORE",
+            "label": "Soggetto Attuatore",
+            "fixed": true
+          },
+          {
+            "key": "Altri comuni interessati",
+            "fixed": true,
+            "related": {
+              "by": "CUP",
+              "show": "Comune_Istat"
+            }
+          },
+          {
+            "key": "PROGETTO IN ESSERE/NUOVO",
+            "label": "Progetto In Essere/Nuovo",
+            "values": {
+              "N": "Nuovo",
+              "E": "In Essere"
+            }
+          },
+          {
+            "key": "Finanziamento_PNRR",
+            "label": "Finanziamento PNRR",
+            "suffix": "€"
+          },
+          {
+            "key": "Valore_Progetto",
+            "label": "Finanziamento Totale",
+            "suffix": "€"
+          },
+          {
+            "key": "CATEGORIA INTERVENTO",
+            "label": "Categoria Intervento"
+          },
+          {
+            "key": "TIPOLOGIA INTERVENTO",
+            "label": "Tipologia Intervento",
+            "values": {
+              "D": "art. 25, comma 2, lett. D del d.lgs. n. 1/2018",
+              "E": "art. 25, comma 2, lett. E del d.lgs. n. 1/2018"
+            }
+          },
+          {
+            "key": "StatoLavori",
+            "label": "Stato Lavori"
+          }
+        ]
+      },
       "join": [
         {
           "name": "progetti",
@@ -40,61 +95,6 @@
             "finanziamento": {
               "sum": "Valore_Progetto"
             }
-          },
-          "featureProperties": {
-            "fields": [
-              {
-                "key": "CUP",
-                "fixed": true
-              },
-              {
-                "key": "SOGGETTO ATTUATORE",
-                "label": "Soggetto Attuatore",
-                "fixed": true
-              },
-              {
-                "key": "Altri comuni interessati",
-                "fixed": true,
-                "related": {
-                  "by": "CUP",
-                  "show": "Comune_Istat"
-                }
-              },
-              {
-                "key": "PROGETTO IN ESSERE/NUOVO",
-                "label": "Progetto In Essere/Nuovo",
-                "values": {
-                  "N": "Nuovo",
-                  "E": "In Essere"
-                }
-              },
-              {
-                "key": "Finanziamento_PNRR",
-                "label": "Finanziamento PNRR",
-                "suffix": "€"
-              },
-              {
-                "key": "Valore_Progetto",
-                "label": "Finanziamento Totale",
-                "suffix": "€"
-              },
-              {
-                "key": "CATEGORIA INTERVENTO",
-                "label": "Categoria Intervento"
-              },
-              {
-                "key": "TIPOLOGIA INTERVENTO",
-                "label": "Tipologia Intervento",
-                "values": {
-                  "D": "art. 25, comma 2, lett. D del d.lgs. n. 1/2018",
-                  "E": "art. 25, comma 2, lett. E del d.lgs. n. 1/2018"
-                }
-              },
-              {
-                "key": "StatoLavori",
-                "label": "Stato Lavori"
-              }
-            ]
           }
         }
       ]
