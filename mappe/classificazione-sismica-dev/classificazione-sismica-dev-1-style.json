@@ -1,0 +1,259 @@
+{
+  "default" : {
+    "weight" : 0.8,
+    "opacity" : 1,
+    "fillOpacity" : 1,
+    "smoothFactor" : 0.3
+  },
+  "rules" : [ {
+    "when" : {
+      "ZONA_SISMICA" : "1"
+    },
+    "style" : {
+      "fillColor" : "#fe5500",
+      "color" : "#fe5500"
+    },
+    "legend" : "Zona 1"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "1a"
+    },
+    "style" : {
+      "fillColor" : "#fe6300",
+      "color" : "#fe6300"
+    },
+    "legend" : "Zona 1a"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "1b"
+    },
+    "style" : {
+      "fillColor" : "#fe6300",
+      "color" : "#fe6300"
+    },
+    "legend" : "Zona 1b"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "1-2A"
+    },
+    "style" : {
+      "fillColor" : "#ff5400",
+      "color" : "#fdaa00",
+      "pattern" : {
+        "type" : "stripe",
+        "options" : {
+          "weight" : 5,
+          "spaceWeight" : 3,
+          "height" : 8,
+          "width" : 8,
+          "color" : "#ff5400",
+          "spaceColor" : "#fdaa00",
+          "opacity" : 1,
+          "spaceOpacity" : 1,
+          "angle" : -45
+        }
+      }
+    },
+    "legend" : "Zona 1-2A"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2a"
+    },
+    "style" : {
+      "fillColor" : "#e58a00",
+      "color" : "#e58a00"
+    },
+    "legend" : "Zona 2a"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2"
+    },
+    "style" : {
+      "fillColor" : "#e49800",
+      "color" : "#e49800"
+    },
+    "legend" : "Zona 2"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2A"
+    },
+    "style" : {
+      "fillColor" : "#fdaa00",
+      "color" : "#fdaa00"
+    },
+    "legend" : "Zona 2A"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2A-2B"
+    },
+    "style" : {
+      "fillColor" : "#fed27f",
+      "color" : "#fed27f"
+    },
+    "legend" : "Zona 2A-2B"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2b"
+    },
+    "style" : {
+      "fillColor" : "#fee58b",
+      "color" : "#fee58b"
+    },
+    "legend" : "Zona 2b"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2B"
+    },
+    "style" : {
+      "fillColor" : "#feeaaf",
+      "color" : "#feeaaf"
+    },
+    "legend" : "Zona 2B"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2c"
+    },
+    "style" : {
+      "fillColor" : "#feeaaf",
+      "color" : "#feeaaf"
+    },
+    "legend" : "Zona 2c"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2d"
+    },
+    "style" : {
+      "fillColor" : "#ffeec2",
+      "color" : "#ffeec2"
+    },
+    "legend" : "Zona 2d"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2A-3A-3B"
+    },
+    "style" : {
+      "fillColor" : "#ff7d00",
+      "color" : "#fbff00",
+      "pattern" : {
+        "type" : "stripe",
+        "options" : {
+          "weight" : 5,
+          "spaceWeight" : 3,
+          "height" : 8,
+          "width" : 8,
+          "color" : "#ff7d00",
+          "spaceColor" : "#fbff00",
+          "opacity" : 1,
+          "spaceOpacity" : 1,
+          "angle" : 45
+        }
+      }
+    },
+    "legend" : "Zona 2A-3A-3B"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "2B-3A"
+    },
+    "style" : {
+      "fillColor" : "#fbff00",
+      "color" : "#fbff00",
+      "pattern" : {
+        "type" : "stripe",
+        "options" : {
+          "weight" : 4,
+          "spaceWeight" : 4,
+          "height" : 8,
+          "width" : 8,
+          "color" : "#ff7c00",
+          "spaceColor" : "#fbff00",
+          "opacity" : 1,
+          "spaceOpacity" : 1,
+          "angle" : -45
+        }
+      }
+    },
+    "legend" : "Zona 2B-3A"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3"
+    },
+    "style" : {
+      "fillColor" : "#e4d500",
+      "color" : "#e4d500"
+    },
+    "legend" : "Zona 3"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3S"
+    },
+    "style" : {
+      "fillColor" : "#fbff00",
+      "color" : "#fbff00",
+      "pattern" : {
+        "type" : "point",
+        "options" : {
+          "width" : 5,
+          "height" : 5,
+          "radius" : 1,
+          "color" : "#e99300",
+          "backgroundColor" : "#fbff00"
+        }
+      }
+    },
+    "legend" : "Zona 3S"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3a"
+    },
+    "style" : {
+      "fillColor" : "#cffe72",
+      "color" : "#cffe72"
+    },
+    "legend" : "Zona 3a"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3A"
+    },
+    "style" : {
+      "fillColor" : "#dffe72",
+      "color" : "#dffe72"
+    },
+    "legend" : "Zona 3A"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3A-3B"
+    },
+    "style" : {
+      "fillColor" : "#feffbd",
+      "color" : "#feffbd"
+    },
+    "legend" : "Zona 3A-3B"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3b"
+    },
+    "style" : {
+      "fillColor" : "#fffec8",
+      "color" : "#fffec8"
+    },
+    "legend" : "Zona 3b"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "3B"
+    },
+    "style" : {
+      "fillColor" : "#fffece",
+      "color" : "#fffece"
+    },
+    "legend" : "Zona 3B"
+  }, {
+    "when" : {
+      "ZONA_SISMICA" : "4"
+    },
+    "style" : {
+      "fillColor" : "#cbcbcb",
+      "color" : "#cbcbcb"
+    },
+    "legend" : "Zona 4"
+  } ]
+}
