@@ -1,8 +1,0 @@
-{
-  "default" : {
-    "icon" : {
-      "url" : "https://raw.githubusercontent.com/geosdi/rischio-dighe/main/diga.png",
-      "size" : [ 24, 24 ]
-    }
-  }
-}
