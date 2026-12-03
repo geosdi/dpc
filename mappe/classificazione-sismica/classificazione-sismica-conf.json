@@ -23,6 +23,13 @@
     "featureProperties" : {
       "fields" : [ "REGIONE", "PROV_CITTA_METROPOLITANA", "SIGLA_PROV", "COMUNE", "COD_ISTAT_COMUNE", "ZONA_SISMICA" ]
     }
+  }, {
+    "key" : "7b4960b4-24d3-44dd-95ae-8cdf98643e94",
+    "label" : "regioni",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/confini-regionali/confini-regionali.geojson",
+    "datasetSlug" : "confini-regionali",
+    "datasetName" : "confini-regionali"
   } ],
   "filters" : {
     "fields" : [ {
