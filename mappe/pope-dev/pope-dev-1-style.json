@@ -1,0 +1,10 @@
+{
+  "default" : {
+    "fillColor" : "#e3ec6d",
+    "radius" : 6,
+    "weight" : 0.5,
+    "opacity" : 1,
+    "fillOpacity" : 1,
+    "color" : "white"
+  }
+}

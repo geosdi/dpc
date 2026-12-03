@@ -1,0 +1,77 @@
+{
+  "formatVersion" : 2,
+  "name" : "Messa inizio pontificato Papa Leone XIV",
+  "featureInfo" : {
+    "pick" : "clicked"
+  },
+  "logo" : {
+    "secondary" : "https://raw.githubusercontent.com/geosdi/funerali-papa-francesco/refs/heads/main/roma-pc-giubileo_ridotto.png"
+  },
+  "geolocation" : true,
+  "layers" : [ {
+    "key" : "99e4ff7a-aacf-4869-ae5e-a1e8edb514cb",
+    "label" : "Gates",
+    "visible" : true,
+    "featureInfo" : false,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-1-gate.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-1-style.json",
+    "tooltip" : {
+      "className" : "tooltip-yellow",
+      "properties" : [ {
+        "key" : "nome"
+      } ],
+      "fixed" : true
+    },
+    "routes" : [ {
+      "file" : "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/percorsi.geojson",
+      "match" : {
+        "gate" : "percorso",
+        "feature" : "id"
+      },
+      "style" : {
+        "delay" : 800,
+        "dashArray" : [ 48, 20 ],
+        "weight" : 5,
+        "color" : "#e106f1",
+        "pulseColor" : "#FFFFFF",
+        "hardwareAccelerated" : true
+      },
+      "accessPoints" : {
+        "file" : "https://raw.githubusercontent.com/geosdi/Messa-inizio-pontificato-Papa-Leone-XIV/refs/heads/main/accessi.geojson",
+        "match" : {
+          "gate" : "percorso",
+          "feature" : "percorso",
+          "list" : true
+        },
+        "label" : "codice",
+        "tooltipClass" : "tooltip-yellow",
+        "style" : {
+          "radius" : 8,
+          "fillColor" : "#ff7800",
+          "color" : "#000",
+          "weight" : 1,
+          "opacity" : 1,
+          "fillOpacity" : 0.8
+        }
+      }
+    } ]
+  }, {
+    "key" : "6ab818c5-98f8-4743-9d4f-bb8d49ac39a9",
+    "label" : "Servizi",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-2-servizi.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-2-style.json",
+    "tooltip" : {
+      "properties" : [ {
+        "key" : "tipo"
+      } ],
+      "fixed" : false
+    }
+  }, {
+    "key" : "b62ba7b1-feac-4114-a00a-bdb1daeaa6e3",
+    "label" : "Zona Calda",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-3-zona_calda_sanpietro.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/pope-dev/pope-dev-3-style.json"
+  } ]
+}
