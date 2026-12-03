@@ -1,0 +1,30 @@
+{
+  "formatVersion" : 2,
+  "name" : "attivita-produttive",
+  "navigationGuide" : {
+    "header" : "Guida alla navigazione",
+    "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_att_prod/guide_att_prod.html"
+  },
+  "featureInfo" : {
+    "header" : {
+      "properties" : [ {
+        "label" : "Attività Produttive"
+      } ]
+    }
+  },
+  "layers" : [ {
+    "key" : "62bbac83-cf48-45e3-bff7-2318acc912c7",
+    "label" : "Comuni terremoto",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/attivita-produttive-dev/attivita-produttive-dev-1-Comuni_terremoto.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/attivita-produttive-dev/attivita-produttive-dev-1-style.json"
+  }, {
+    "key" : "64c5ae8c-3fac-4b43-bf86-7d03f48449e1",
+    "label" : "Attività Produttive",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/attivita-produttive-dev/attivita-produttive-dev-2-ComuniAgricIndus.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/attivita-produttive-dev/attivita-produttive-dev-2-style.json"
+  } ]
+}
