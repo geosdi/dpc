@@ -73,12 +73,7 @@
           "sum" : "Valore_Progetto"
         }
       }
-    } ],
-    "tooltip" : {
-      "properties" : [ {
-        "key" : "Comune"
-      } ]
-    }
+    } ]
   } ],
   "featureInfo" : {
     "view" : "sidebar",
