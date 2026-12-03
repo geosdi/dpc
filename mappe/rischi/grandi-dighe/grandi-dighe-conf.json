@@ -1,0 +1,52 @@
+{
+  "formatVersion" : 2,
+  "name" : "Grandi Dighe",
+  "description" : "Dighe:comuni a valle",
+  "featureInfo" : {
+    "view" : "sidebar",
+    "header" : {
+      "properties" : [ {
+        "label" : "DIGHE"
+      } ]
+    },
+    "pick" : "clicked"
+  },
+  "featureTable" : { },
+  "filters" : {
+    "fields" : [ {
+      "key" : "idDiga",
+      "label" : "idDiga (nArc+sub)",
+      "match" : "eq",
+      "urlParam" : "id_diga"
+    }, {
+      "key" : "nome Diga",
+      "on" : [ "nomeDiga" ],
+      "urlParam" : "nome_diga"
+    } ]
+  },
+  "layers" : [ {
+    "key" : "109a465e-0957-4324-bfa3-d5d5d77a843e",
+    "label" : "Area IT-Alert",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-1-dighe_aree_semplificate.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-1-style.json"
+  }, {
+    "key" : "b8dadd18-ac93-492b-ab63-5685ba66bd9c",
+    "label" : "Comuni a valle",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-2-comuni_a_valle.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-2-style.json",
+    "tooltip" : {
+      "properties" : [ {
+        "key" : "nomeComune",
+        "label" : "Comune"
+      } ]
+    }
+  }, {
+    "key" : "8c4331e4-4150-4337-a2ea-4183f9d579ff",
+    "label" : "Anagrafica dighe",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-3-anagrafica_dighe_04_2024.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/rischi/grandi-dighe/grandi-dighe-3-style.json"
+  } ]
+}
