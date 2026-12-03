@@ -1,0 +1,27 @@
+{
+  "formatVersion" : 2,
+  "name" : "L'area di frana e la fascia di sicurezza",
+  "description" : "Emergenza Frana Niscemi 2026",
+  "layers" : [ {
+    "key" : "52b8c4d8-d6e8-478d-ab73-5ae77351db37",
+    "label" : "Edificato - Aggregati",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-1-edificato_aree_iterdette.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-1-style.json"
+  }, {
+    "key" : "e0d14c99-3afc-40d6-ab61-e1b2854b798f",
+    "label" : "Fascia Sicurezza - OS19_28_02_2026",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-2-fascia_sicurezza_OS19_28_02_2026.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-2-style.json"
+  }, {
+    "key" : "d18dc1bd-250b-4feb-8be1-b4efda123135",
+    "label" : "Area Interdetta - OS14_01_02_2026",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-3-area_interdetta_OS14_01_02_2026.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/niscemi-area-frana-dev/niscemi-area-frana-dev-3-style.json"
+  } ]
+}
