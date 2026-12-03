@@ -1,0 +1,18 @@
+{
+  "rules" : [ {
+    "when" : {
+      "nome" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "shape" : "triangle",
+      "fillColor" : "#0084ff",
+      "color" : "#000000",
+      "weight" : 1,
+      "fillOpacity" : 0.8,
+      "radius" : 9
+    },
+    "legend" : "Vulcani sottomarini"
+  } ]
+}
