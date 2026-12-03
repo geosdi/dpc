@@ -1,12 +1,12 @@
 {
   "formatVersion" : 2,
   "name" : "Prova GitHub",
-  "description" : "",
   "layers" : [ {
     "label" : "Confini regionali",
     "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/confini-regionali/confini-regionali.geojson",
     "visible" : true,
     "key" : "d0c14c3b-f098-430e-bd77-6285b4a80991",
-    "featureInfo" : false
+    "featureInfo" : false,
+    "style" : "prova-github-113608-1-style.json"
   } ]
 }
