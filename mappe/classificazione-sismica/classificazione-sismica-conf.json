@@ -1,62 +1,33 @@
 {
-  "formatVersion": 2,
-  "name": "Classificazione Sismica",
-  "description": "Classificazione Sismica al 31 maggio 2025",
-  "layers": [
-    {
-      "key": "c680c19e-d0e3-484e-8f5c-292e20c05e50",
-      "label": "Zone sismiche",
-      "visible": true,
-      "url": "https://raw.githubusercontent.com/geosdi/geosdi-data/refs/heads/main/limits_IT_municipalities.topo.json",
-      "style": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-style.json",
-      "join": [
-        {
-          "name": "classificazione_sismica",
-          "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
-          "dataKey": "COD_ISTAT_COMUNE",
-          "layerKey": "com_istat_code_2024_num",
-          "labelKey": "COMUNE"
-        }
-      ],
-      "tooltip": {
-        "properties": [
-          {
-            "key": "name"
-          }
-        ]
-      },
-      "featureProperties": {
-        "fields": [
-          "REGIONE",
-          "PROV_CITTA_METROPOLITANA",
-          "SIGLA_PROV",
-          "COMUNE",
-          "COD_ISTAT_COMUNE",
-          "ZONA_SISMICA"
-        ]
-      }
+  "formatVersion" : 2,
+  "name" : "Classificazione Sismica",
+  "description" : "Classificazione Sismica al 31 maggio 2025",
+  "layers" : [ {
+    "key" : "c680c19e-d0e3-484e-8f5c-292e20c05e50",
+    "label" : "Zone sismiche",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/geosdi-data/refs/heads/main/limits_IT_municipalities.topo.json",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-style.json",
+    "join" : [ {
+      "name" : "classificazione_sismica",
+      "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/classificazione-sismica/classificazione-sismica-aggiornata-maggio-2025.csv",
+      "dataKey" : "COD_ISTAT_COMUNE",
+      "layerKey" : "com_istat_code_2024_num",
+      "labelKey" : "COMUNE"
+    } ],
+    "tooltip" : {
+      "properties" : [ {
+        "key" : "name"
+      } ]
     },
-    {
-      "key": "2cee869c-8d8e-4d96-8e46-5ca64e8c80d4",
-      "label": "Confini regionali",
-      "visible": true,
-      "url": "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/confini-regionali/confini-regionali.geojson",
-      "style": {
-        "default": {
-          "color": "#2b2b2b",
-          "weight": 0.8,
-          "opacity": 1
-        }
-      },
-      "featureInfo": false
+    "featureProperties" : {
+      "fields" : [ "REGIONE", "PROV_CITTA_METROPOLITANA", "SIGLA_PROV", "COMUNE", "COD_ISTAT_COMUNE", "ZONA_SISMICA" ]
     }
-  ],
-  "filters": {
-    "fields": [
-      {
-        "key": "COMUNE",
-        "label": "Comune"
-      }
-    ]
+  } ],
+  "filters" : {
+    "fields" : [ {
+      "key" : "COMUNE",
+      "label" : "Comune"
+    } ]
   }
 }
