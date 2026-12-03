@@ -1,0 +1,75 @@
+{
+  "rules" : [ {
+    "when" : {
+      "Mezzo_di_trasporto" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "shape" : "circle",
+      "fillColor" : "#688a50",
+      "color" : "#000000",
+      "weight" : 1,
+      "opacity" : 1,
+      "fillOpacity" : 1,
+      "radius" : 6
+    },
+    "legend" : {
+      "label" : "Area di incontro",
+      "toggle" : true
+    }
+  }, {
+    "when" : {
+      "Area_di_attesa" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "shape" : "square",
+      "fillColor" : "#749cd8",
+      "color" : "#000000",
+      "weight" : 1,
+      "opacity" : 1,
+      "fillOpacity" : 0.8,
+      "radius" : 7
+    },
+    "legend" : {
+      "label" : "Area di attesa",
+      "toggle" : true
+    }
+  }, {
+    "when" : {
+      "Zona" : {
+        "exists" : true
+      }
+    },
+    "style" : {
+      "color" : "#d19853",
+      "weight" : 2,
+      "opacity" : 0.8,
+      "fillOpacity" : 0.8
+    }
+  }, {
+    "when" : {
+      "Zona" : "GIALLA"
+    },
+    "style" : {
+      "fillColor" : "#FFFF00"
+    },
+    "legend" : {
+      "label" : "Zona gialla",
+      "toggle" : true
+    }
+  }, {
+    "when" : {
+      "Zona" : "ROSSA"
+    },
+    "style" : {
+      "fillColor" : "#FF0000"
+    },
+    "legend" : {
+      "label" : "Zona rossa",
+      "toggle" : true
+    }
+  } ]
+}
