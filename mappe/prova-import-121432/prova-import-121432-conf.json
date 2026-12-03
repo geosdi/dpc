@@ -1,0 +1,50 @@
+{
+  "formatVersion" : 2,
+  "name" : "Prova import",
+  "info" : {
+    "header" : "Legenda delle fasi di progetto",
+    "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/legend_2/legend.html"
+  },
+  "navigationGuide" : {
+    "header" : "Guida alla navigazione",
+    "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_4/navigation_guide.html"
+  },
+  "statistics" : {
+    "totals" : {
+      "header" : "Totali di interventi e progetti",
+      "values" : [ {
+        "layer" : "e43f2ad5-54ba-4c75-883d-c0487f460418",
+        "description" : "Numero complessivo dei progetti di ripristino e messa in sicurezza"
+      } ]
+    },
+    "counters" : {
+      "header" : "Contatore",
+      "layers" : [ {
+        "layer" : "e43f2ad5-54ba-4c75-883d-c0487f460418",
+        "properties" : [ "Stato_di_avanzamento" ]
+      } ]
+    }
+  },
+  "featureInfo" : {
+    "header" : {
+      "properties" : [ {
+        "label" : "accoglienza"
+      } ]
+    }
+  },
+  "layers" : [ {
+    "key" : "ed87046a-b235-4c24-b830-8dfa5159763b",
+    "label" : "Comuni terremoto",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/main/mappe/prova-import-121432/prova-import-121432-1-Comuni_terremoto.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/main/mappe/prova-import-121432/prova-import-121432-1-style.json",
+    "download" : true
+  }, {
+    "key" : "e43f2ad5-54ba-4c75-883d-c0487f460418",
+    "label" : "SAE",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/main/mappe/prova-import-121432/prova-import-121432-2-SAE_Comunicazione_1.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/main/mappe/prova-import-121432/prova-import-121432-2-style.json",
+    "download" : true
+  } ]
+}
