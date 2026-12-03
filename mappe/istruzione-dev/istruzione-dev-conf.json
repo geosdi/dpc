@@ -1,0 +1,30 @@
+{
+  "formatVersion" : 2,
+  "name" : "istruzione",
+  "navigationGuide" : {
+    "header" : "Guida alla navigazione",
+    "url" : "https://raw.githubusercontent.com/pcm-dpc/DPC-Mappe/master/emergenze/terremoto-centro-italia/navigation_guide_istruzione/guide_istruzione.html"
+  },
+  "featureInfo" : {
+    "header" : {
+      "properties" : [ {
+        "label" : "Istruzione"
+      } ]
+    }
+  },
+  "layers" : [ {
+    "key" : "2fb197ed-80fa-4074-87b1-3bba64e74033",
+    "label" : "Comuni terremoto",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/istruzione-dev/istruzione-dev-1-Comuni_terremoto.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/istruzione-dev/istruzione-dev-1-style.json"
+  }, {
+    "key" : "1aeed79f-de71-4e52-bf8e-923044597d95",
+    "label" : "Istruzione",
+    "visible" : true,
+    "download" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/istruzione-dev/istruzione-dev-2-ComuniIstruzione.geojson",
+    "style" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/istruzione-dev/istruzione-dev-2-style.json"
+  } ]
+}
