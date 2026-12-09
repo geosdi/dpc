@@ -1,0 +1,13 @@
+{
+  "formatVersion" : 2,
+  "name" : "Segnalazioni di frane (dev)",
+  "description" : "Le segnalazioni del report « Segnalazioni di frane », lette dal suo dataset.",
+  "layers" : [ {
+    "key" : "bd20bda5-ef2d-48cb-96a5-a16840485fa2",
+    "label" : "Segnalazioni di frane",
+    "visible" : true,
+    "url" : "http://localhost:4200/api/datasets/segnalazioni-frane/layers/geojson",
+    "datasetSlug" : "segnalazioni-frane",
+    "datasetName" : "Segnalazioni di frane"
+  } ]
+}
