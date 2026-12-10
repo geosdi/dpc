@@ -16,5 +16,11 @@
     "url" : "http://localhost:4200/api/datasets/segnalazioni-frane/layers/geojson",
     "datasetSlug" : "segnalazioni-frane",
     "datasetName" : "Segnalazioni di frane"
+  }, {
+    "key" : "prova-claude-layer",
+    "label" : "Prova Claude layer",
+    "visible" : true,
+    "url" : "https://raw.githubusercontent.com/geosdi/dpc/dev/mappe/segnalazioni-frane-dev/prova-claude.json",
+    "datasetName" : "Segnalazioni di frane"
   } ]
 }
