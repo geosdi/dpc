@@ -1,0 +1,12 @@
+{
+  "formatVersion" : 2,
+  "name" : "Allagamenti in città 1912",
+  "layers" : [ {
+    "key" : "7b2a75b5-13db-41b4-bcd9-4556e666a168",
+    "label" : "Allagamenti in città 1912",
+    "visible" : true,
+    "url" : "http://localhost:4200/api/datasets/allagamenti-in-citta-1912/layers/geojson",
+    "datasetSlug" : "allagamenti-in-citta-1912",
+    "datasetName" : "Allagamenti in città 1912"
+  } ]
+}
