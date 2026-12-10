@@ -1,0 +1,12 @@
+{
+  "formatVersion" : 2,
+  "name" : "Segnalazioni di frane",
+  "layers" : [ {
+    "key" : "33b9c1f1-e530-4adb-912d-fa38e070ea6f",
+    "label" : "Segnalazioni di frane",
+    "visible" : true,
+    "url" : "http://localhost:4200/api/datasets/segnalazioni-frane/layers/geojson",
+    "datasetSlug" : "segnalazioni-frane",
+    "datasetName" : "Segnalazioni di frane"
+  } ]
+}
