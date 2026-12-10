@@ -9,5 +9,12 @@
     "url" : "http://localhost:4200/api/datasets/segnalazioni-frane/layers/geojson",
     "datasetSlug" : "segnalazioni-frane",
     "datasetName" : "Segnalazioni di frane"
+  }, {
+    "key" : "prova-claude-scheda",
+    "label" : "Prova Claude scheda",
+    "visible" : true,
+    "url" : "http://localhost:4200/api/datasets/segnalazioni-frane/layers/geojson",
+    "datasetSlug" : "segnalazioni-frane",
+    "datasetName" : "Segnalazioni di frane"
   } ]
 }
