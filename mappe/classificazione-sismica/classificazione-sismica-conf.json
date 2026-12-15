@@ -30,7 +30,7 @@
     "url" : "https://raw.githubusercontent.com/geosdi/dpc/refs/heads/main/mappe/confini-regionali/confini-regionali.geojson",
     "datasetSlug" : "confini-regionali",
     "datasetName" : "confini-regionali",
-    "style" : "prova-rimozione-style.json"
+    "style" : "classificazione-sismica-dev-2-style.json"
   } ],
   "filters" : {
     "fields" : [ {
